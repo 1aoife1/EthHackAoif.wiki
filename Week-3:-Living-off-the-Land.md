@@ -661,7 +661,7 @@ This command runs Microsoft's MSBuild utility and tells it to process the demo.c
 **Exact command I ran:**
 `rundll32.exe shell32.dll,Control_RunDLL`
 
-**Screenshot of YOUR output:**
+**Screenshot of output:**
 
 <img width="710" height="268" alt="image" src="https://github.com/user-attachments/assets/07bdf15e-9a4c-4b25-9ea5-77ed1622a001" />
 
