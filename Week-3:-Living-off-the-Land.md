@@ -1,5 +1,3 @@
-** Disclaimer: ChatGpt Used for Markdown Formatting Ease.**
-
 
 # Task 1: LOLBin Identification and Documentation
 
@@ -701,3 +699,6 @@ This command launches the legitimate Windows rundll32.exe utility and tells it t
 - Enable Sysmon image-load logging with **Event ID 7** for DLL activity.
 - Collect Sysmon logs centrally for SOC monitoring and correlation.
 - Monitor command-line arguments, parent processes, executable paths, and user context.
+
+
+**ChatGpt Used for Markdown Formatting Ease.**
