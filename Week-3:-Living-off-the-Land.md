@@ -1,3 +1,6 @@
+** Disclaimer: ChatGpt Used for Markdown Formatting Ease.**
+
+
 # Task 1: LOLBin Identification and Documentation
 
 | LOLBin | Legitimate Purpose | How It Can Be Abused | MITRE ATT&CK ID | Advisory Evidence |
