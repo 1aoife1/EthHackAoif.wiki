@@ -70,3 +70,36 @@ directive file:
 
 # Task 2: Exfiltration
 
+The resulting files can then be exfiltrated using a meterpreter reverse tcp session.
+
+# Meterpreter session established: 
+
+Using the multi/handler exploit and the reverse tcp payload, establish a session like so, using: (add detail)
+
+<img width="723" height="434" alt="image" src="https://github.com/user-attachments/assets/38dea58a-5c37-4074-bd23-fd23a807ac7b" />
+
+Then, download the compressed enumeration files to the kali machine using meterpreter's download command
+
+<img width="672" height="191" alt="image" src="https://github.com/user-attachments/assets/4815656c-6fbc-4bee-90e0-5a5f0257f6c6" />
+
+File download verification:
+
+<img width="425" height="187" alt="image" src="https://github.com/user-attachments/assets/4a1b1e0d-7337-4d3f-b4a9-b15ee756a7cc" />
+
+# Task 3: File Decompression:
+
+(Video)
+
+Questions: 
+
+**Which archive format produced the smallest file?**
+
+
+
+**Which compression tool was easiest to use?**
+
+Powershell's compress archive was the easiest tool to use in this scenario.
+
+# Task 4: Non-Standard Protocol Exfiltration
+
+
