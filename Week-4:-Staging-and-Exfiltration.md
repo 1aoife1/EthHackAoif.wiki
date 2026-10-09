@@ -122,4 +122,4 @@ PowerShell's `Compress-Archive` was the easiest tool to use in this scenario bec
 
 # Task 4: Non-Standard Protocol Exfiltration
 
-Video in progress
+Video in progress (Almost done. Editing)
