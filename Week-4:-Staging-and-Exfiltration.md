@@ -111,10 +111,12 @@ I decompressed the archives on the Kali machine and checked the extracted files 
 
 **Which archive format produced the smallest file?**
 
-[Insert the archive format that produced the smallest file based on your file-size comparison.]
+They all seemed to be of equal size.
 
 **Which compression tool was easiest to use?**
 
 PowerShell's `Compress-Archive` was the easiest tool to use in this scenario because it is built into Windows PowerShell and requires no additional software installation.
 
 # Task 4: Non-Standard Protocol Exfiltration
+
+Video in progress
