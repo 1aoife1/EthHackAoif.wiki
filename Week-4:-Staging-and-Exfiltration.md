@@ -107,6 +107,9 @@ I verified the transfers on the Kali machine by checking that the downloaded arc
 
 I decompressed the archives on the Kali machine and checked the extracted files to verify that the enumeration results remained readable after transfer. The accompanying video demonstrates the decompression process and the contents of the extracted files.
 
+https://youtu.be/TfXbPw7wRag 
+
+
 ### Questions
 
 **Which archive format produced the smallest file?**
