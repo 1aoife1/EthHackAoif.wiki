@@ -2,11 +2,7 @@
 
 First, Microsoft Word and Metasploit Framework must be installed on your system.
 
-(Installation Proof)
-
 Then, Open Word and navigate to View > Macros > View Macros,
-
-(Screenshot of Macro Tab)
 
 Select "AutoOpen" and paste the provided macro code, replacing the placeholder IP address (YOUR_ACTUAL_IP) with the IP address of your attack VM.
 
